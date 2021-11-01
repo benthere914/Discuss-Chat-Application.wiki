@@ -1,13 +1,13 @@
 # [Feature List](https://github.com/benthere914/Discuss/wiki/Feature-Lists)
 
 
-# User Stories
+# [User Stories](https://github.com/benthere914/Discuss/wiki/User-Stories)
 
 
-# Database Schema
+# [Database Schema](https://github.com/benthere914/Discuss/wiki/Database-Schema)
 
 
-# API Routes
+# [API Routes](https://github.com/benthere914/Discuss/wiki/API-Routes)
 
 
-# Frontend Routes
+# [Frontend Routes](https://github.com/benthere914/Discuss/wiki/Frontend-Routes)
