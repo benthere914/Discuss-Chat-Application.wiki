@@ -1,4 +1,4 @@
-# [Feature List](https://github.com/benthere914/Discuss/wiki/Feature-Lists)
+# [Feature List](https://github.com/benthere914/Discuss/wiki/Feature-List)
 
 
 # [User Stories](https://github.com/benthere914/Discuss/wiki/User-Stories)
