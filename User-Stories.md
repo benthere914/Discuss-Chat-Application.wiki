@@ -29,6 +29,11 @@
    * While on any page of the site:
       * I can log out of my account and be redirected to the home page
          * So that I can easily log out to keep my information secure.
+### Editing User
+* As a logged in user, I want to be able to edit my account info (password, email, profile picture)
+   * While on any page of the site:
+      * I can click a button to show a modal that allows me to edit my account info
+         * So I can update my profile as desired
 
 ## Servers
 ### Viewing Servers
