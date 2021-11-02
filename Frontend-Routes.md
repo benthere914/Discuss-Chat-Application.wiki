@@ -13,10 +13,10 @@
     channel page
 
 ## /channels/:serverId
-    first channel on server
+    first channel on server or default server splash page
 
 ## /channels/@me/:channelId
     personal channel
 
 ## /channels/@me
-    first personal channel
+    first personal channel or default personal channel splash page
