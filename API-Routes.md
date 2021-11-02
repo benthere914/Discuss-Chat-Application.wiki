@@ -13,10 +13,10 @@ A logged in user may view, create, edit, and delete a server
 
 ## `/channels`
 A logged in user may view, create, edit, and delete a channel
-* `GET /channels/:id`
-* `POST /channels/:id`
-* `PATCH /channels/:id`
-* `DELETE /channels/:id`
+* `GET /servers/:serverId/:channelId`
+* `POST /servers/:serverId/:channelId``
+* `PATCH /servers/:serverId/:channelId`
+* `DELETE /servers/:serverId/:channelId`
 
 ## `/server_members`
 A logged in user may join a server (POST) or leave a server (DELETE)
