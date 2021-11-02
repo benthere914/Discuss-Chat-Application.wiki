@@ -33,11 +33,11 @@
 ## Servers
 ### Viewing Servers
 * As a logged in user that has not joined any servers yet, I want to be able to view servers that I can join
-   * When I'm on the `/` page:
+   * When I'm on the `/channels` page:
       * I can view and search for existing servers to join
           * So I can easily join servers
 * As a logged in user that has joined at least one server, I want to be able to view the servers that I've joined 
-   * When I'm on the `/` page:
+   * When I'm on the `/channels` page:
       * I can view the servers I have joined
           * So I can quickly view servers and their associated channels
 
@@ -49,12 +49,62 @@
 
 ### Editing Servers 
 * As a logged in user, I want to be able to edit a server that I own
-   * When I'm on the `/server/:id` page:
+   * When I'm on the `/channels/:serverId` page:
       * I can edit the server name
           * So I can change the name of the server
 
 ### Deleting Servers
-* As a logged in user, I want to be able to edit a server that I own
-   * When I'm on the `/server/:id` page:
+* As a logged in user, I want to be able to delete a server that I own
+   * When I'm on the `/channels/:serverId` page:
       * I can delete the server
           * So I can delete the server
+
+## Channels
+### Viewing Channels
+* As a logged in user, I want to be able to view channels associated with a server
+   * When I'm on the `/channels/:serverId/:channelId` page:
+      * I can view the channels in the server
+          * So I can quickly view channels and navigate between them
+
+### Creating Channels
+* As a logged in user, I want to be able to create a channel for a server that I own
+   * When I'm on the `/channels/:serverId` page:
+      * I can create a channel 
+          * So I can create a channel for the server
+
+### Editing Channels 
+* As a logged in user, I want to be able to edit a server that I own
+   * When I'm on the `/channels/:serverId` page:
+      * I can edit the channel name
+          * So I can change the name of the channel
+
+### Deleting Channels
+* As a logged in user, I want to be able to edit a server that I own
+   * When I'm on the `/channels/:serverId` page:
+      * I can delete the channel
+          * So I can delete the channel
+
+## Messages
+### Viewing Messages
+* As a logged in user, I want to be able to view messages in a channel
+   * When I'm on the `/channels/:serverId/:channelId` page:
+      * I can view the messages in the channel 
+          * So I can view the messages
+
+### Creating Messages
+* As a logged in user, I want to be able to create a message in a channel
+   * When I'm on the `/channels/:serverId/:channelId` page:
+      * I can create a message 
+          * So I can create a message in the channel
+
+### Editing Messages 
+* As a logged in user, I want to be able to edit a message that I wrote
+   * When I'm on the `/channels/:serverId/:channelId` page:
+      * I can edit any message that I wrote
+          * So I can edit my messages
+
+### Deleting Messages
+* As a logged in user, I want to be able to delete a message that I wrote
+   * When I'm on the `/channels/:serverId/:channelId` page:
+      * I can delete any message that I wrote
+          * So I can delete the message
