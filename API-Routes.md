@@ -2,6 +2,6 @@
 
 ## `/servers`
 A logged in user may create, edit, and delete a server
-* `POST /server/:id`
-* `PATCH /server/:id`
-* `DELETE /reviews/:id`
+* `POST /servers/:id`
+* `PATCH /servers/:id`
+* `DELETE /servers/:id`
