@@ -14,7 +14,7 @@ A logged in user may view, create, edit, and delete a server
 ## `/channels`
 A logged in user may view, create, edit, and delete a channel
 * `GET /servers/:serverId/:channelId`
-* `POST /servers/:serverId/:channelId``
+* `POST /servers/:serverId/:channelId`
 * `PATCH /servers/:serverId/:channelId`
 * `DELETE /servers/:serverId/:channelId`
 
