@@ -21,5 +21,5 @@
 ## /channels/@me
     first personal channel or default personal channel splash page
 
-@@ /guild-discovery
+## /guild-discovery
     search page for servers to join
