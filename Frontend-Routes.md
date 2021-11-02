@@ -12,5 +12,11 @@
 ## /channels/:serverId/:channelId
     channel page
 
+## /channels/:serverId
+    first channel on server
+
 ## /channels/@me/:channelId
-    personal messages channel
+    personal channel
+
+## /channels/@me
+    first personal channel
