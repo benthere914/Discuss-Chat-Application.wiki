@@ -20,7 +20,7 @@ A logged in user may view, create, edit, and delete a channel
 
 ## `/server_members`
 A logged in user may join a server (POST) or leave a server (DELETE)
-
+* `GET /server_members`
 * `POST /server_members`
 * `DELETE /server_members`
 
