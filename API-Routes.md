@@ -23,3 +23,19 @@ A logged in user may join a server (POST) or leave a server (DELETE)
 
 * `POST /server_members`
 * `DELETE /server_members`
+
+## `/channel_messages`
+A logged in user may view, create, edit, and delete messages
+
+* `POST /channel_messages`
+* `GET /channel_messages`
+* `DELETE /channel_messages`
+* `PATCH /channel_messages`
+
+## `/private_messages`
+A logged in user may view, create, edit, and delete messages
+
+* `POST /private_messages`
+* `GET /private_messages`
+* `DELETE /private_messages`
+* `PATCH /private_messages`
