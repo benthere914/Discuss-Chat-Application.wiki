@@ -10,7 +10,7 @@
     sign up page
 
 ## /channels/:serverId/:channelId
-     channel page
+    channel page
 
 ## /channels/@me/:channelId
     personal messages channel
