@@ -1,16 +1,16 @@
 # Frontend Routes
 
 ## /
-### homepage
+     ### homepage
 
 ## /login
-### log in page
+     ### log in page
 
 ## /signup
-### sign up page
+     ### sign up page
 
 ## /channels/:serverId/:channelId
-### channel page
+     ### channel page
 
 ## /channels/@me/:channelId
-### personal messages channel
+     ### personal messages channel
