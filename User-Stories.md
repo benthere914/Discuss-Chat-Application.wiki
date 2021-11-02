@@ -32,8 +32,8 @@
 
 ## Servers
 ### Viewing Servers
-* As a logged in user that has not joined any servers yet, I want to be able to view servers that I can join
-   * When I'm on the `/channels` page:
+* As a logged in user, I want to be able to view servers that I can join
+   * When I'm on the `/guild-discovery` page:
       * I can view and search for existing servers to join
           * So I can easily join servers
 * As a logged in user that has joined at least one server, I want to be able to view the servers that I've joined 
