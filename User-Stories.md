@@ -29,3 +29,32 @@
    * While on any page of the site:
       * I can log out of my account and be redirected to the home page
          * So that I can easily log out to keep my information secure.
+
+## Servers
+### Viewing Servers
+* As a logged in user that has not joined any servers yet, I want to be able to view servers that I can join
+   * When I'm on the `/` page:
+      * I can view and search for existing servers to join
+          * So I can easily join servers
+* As a logged in user that has joined at least one server, I want to be able to view the servers that I've joined 
+   * When I'm on the `/` page:
+      * I can view the servers I have joined
+          * So I can quickly view servers and their associated channels
+
+### Creating Servers
+* As a logged in user, I want to be able to create a server
+   * When I'm on any page (because the server side bar will always be visible):
+      * I can create a server 
+          * So I can create a server for people to join
+
+### Editing Servers 
+* As a logged in user, I want to be able to edit a server that I own
+   * When I'm on the `/server/:id` page:
+      * I can edit the server name
+          * So I can change the name of the server
+
+### Deleting Servers
+* As a logged in user, I want to be able to edit a server that I own
+   * When I'm on the `/server/:id` page:
+      * I can delete the server
+          * So I can delete the server
