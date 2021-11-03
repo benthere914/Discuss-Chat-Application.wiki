@@ -11,3 +11,5 @@
 
 
 # [Frontend Routes](https://github.com/benthere914/Discuss/wiki/Frontend-Routes)
+
+# [Redux State](https://github.com/benthere914/Discuss/wiki/Redux-State)
