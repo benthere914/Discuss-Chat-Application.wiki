@@ -1,11 +1,11 @@
 # Redux State
 
 ## user state
-{
+`{
    username: username,
    profile pic: profile pic,
    userId: userId
-}
+}`
 ## servers state
 filtered list based on the logged in user
 {
@@ -46,3 +46,10 @@ filtered list based on the logged in user
 }
 
 ## search state
+
+{
+   serverId: {
+      servername: servername, 
+      img: img,
+   }
+}
