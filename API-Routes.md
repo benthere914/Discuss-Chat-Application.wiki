@@ -3,8 +3,8 @@
 ## `/servers`
 A logged in user may view, create, edit, and delete a server
 
-* `GET user/:userId/servers/`
-* `POST user/:userId/servers/`
+* `GET users/:userId/servers/`
+* `POST users/:userId/servers/`
 * `PATCH servers/:serverId`
 * `DELETE servers/:serverId`
 
