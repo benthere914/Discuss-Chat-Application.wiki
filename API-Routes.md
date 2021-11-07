@@ -3,10 +3,10 @@
 ## `/servers`
 A logged in user may view, create, edit, and delete a server
 
-* `GET users/:userId/servers/`
-* `POST users/:userId/servers/`
-* `PATCH servers/:serverId`
-* `DELETE servers/:serverId`
+* `GET /users/:userId/servers/`
+* `POST /users/:userId/servers/`
+* `PATCH /servers/:serverId`
+* `DELETE /servers/:serverId`
 
 (Probably need a route to get all servers, so users can search servers to join)
 * `GET /servers`
@@ -27,7 +27,7 @@ A logged in user may join a server (POST) or leave a server (DELETE)
 ## `/channel_messages`
 A logged in user may view, create, edit, and delete messages
 
-* `POST channel/:channelId`
-* `GET channel/:channelId/messages`
+* `POST channels/:channelId`
+* `GET channels/:channelId/messages`
 * `DELETE messages/:messageId`
 * `PATCH messages/:messageId`
