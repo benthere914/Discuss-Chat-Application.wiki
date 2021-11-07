@@ -27,7 +27,7 @@ A logged in user may join a server (POST) or leave a server (DELETE)
 ## `/channel_messages`
 A logged in user may view, create, edit, and delete messages
 
-* `POST channels/:channelId`
-* `GET channels/:channelId/messages`
-* `DELETE messages/:messageId`
-* `PATCH messages/:messageId`
+* `POST /channels/:channelId`
+* `GET /channels/:channelId/messages`
+* `DELETE /messages/:messageId`
+* `PATCH /messages/:messageId`
